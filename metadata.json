@@ -1,0 +1,5 @@
+{
+  "name": "AI Meme Generator",
+  "description": "Create hilarious memes in seconds. Upload your own image or use a popular template, then use the 'Magic Caption' button to get AI-powered, context-aware caption suggestions. You can also use text prompts to edit your images directly.",
+  "requestFramePermissions": []
+}
